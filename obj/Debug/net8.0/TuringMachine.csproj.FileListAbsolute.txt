@@ -1,0 +1,14 @@
+/Users/svetlanaena/TuringMachine/TuringMachine/obj/Debug/net8.0/TuringMachine.GeneratedMSBuildEditorConfig.editorconfig
+/Users/svetlanaena/TuringMachine/TuringMachine/obj/Debug/net8.0/TuringMachine.AssemblyInfoInputs.cache
+/Users/svetlanaena/TuringMachine/TuringMachine/obj/Debug/net8.0/TuringMachine.AssemblyInfo.cs
+/Users/svetlanaena/TuringMachine/TuringMachine/obj/Debug/net8.0/TuringMachine.csproj.CoreCompileInputs.cache
+/Users/svetlanaena/TuringMachine/TuringMachine/bin/Debug/net8.0/TuringMachine
+/Users/svetlanaena/TuringMachine/TuringMachine/bin/Debug/net8.0/TuringMachine.deps.json
+/Users/svetlanaena/TuringMachine/TuringMachine/bin/Debug/net8.0/TuringMachine.runtimeconfig.json
+/Users/svetlanaena/TuringMachine/TuringMachine/bin/Debug/net8.0/TuringMachine.dll
+/Users/svetlanaena/TuringMachine/TuringMachine/bin/Debug/net8.0/TuringMachine.pdb
+/Users/svetlanaena/TuringMachine/TuringMachine/obj/Debug/net8.0/TuringMachine.dll
+/Users/svetlanaena/TuringMachine/TuringMachine/obj/Debug/net8.0/refint/TuringMachine.dll
+/Users/svetlanaena/TuringMachine/TuringMachine/obj/Debug/net8.0/TuringMachine.pdb
+/Users/svetlanaena/TuringMachine/TuringMachine/obj/Debug/net8.0/TuringMachine.genruntimeconfig.cache
+/Users/svetlanaena/TuringMachine/TuringMachine/obj/Debug/net8.0/ref/TuringMachine.dll
